@@ -1,0 +1,39 @@
+.session-button {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  min-height: 48px;
+  max-width: 100%;
+  padding: .65rem 1.15rem;
+  border: 0;
+  border-radius: 24px;
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.25;
+  cursor: pointer;
+}
+
+.session-button.primary {
+  background: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+}
+
+.session-button.stop:enabled {
+  background: var(--md-sys-color-error);
+  color: #481710;
+}
+
+.session-button:disabled {
+  cursor: default;
+}
+
+.session-button svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+  fill: currentColor;
+}

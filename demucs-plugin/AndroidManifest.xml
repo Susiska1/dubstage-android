@@ -1,0 +1,11 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="susiska.dubstage.demucs" android:versionCode="2" android:versionName="1.1">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <permission android:name="susiska.dubstage.demucs.PROCESS" android:protectionLevel="signature" />
+    <application android:label="DubStage Demucs" android:allowBackup="false" android:theme="@android:style/Theme.Material.NoActionBar">
+        <activity android:name=".ModelActivity" android:exported="true" android:configChanges="orientation|screenSize">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity>
+        <provider android:name=".StemProvider" android:authorities="susiska.dubstage.demucs" android:exported="true" android:permission="susiska.dubstage.demucs.PROCESS" />
+    </application>
+</manifest>

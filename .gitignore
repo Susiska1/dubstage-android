@@ -1,0 +1,9 @@
+/tools/
+work/
+node_modules/
+.svelte-kit/
+build/
+*.apk
+*.idsig
+*.jks
+*.p12
